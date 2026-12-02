@@ -1,100 +1,84 @@
 
 <!DOCTYPE html>
 <html lang="pt-BR">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>The Pet House - Produtos</title>
+
+    <title>Produtos | The Pet House</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
 </head>
 
 <body>
 
     <header>
-        <h1>The Pet House</h1>
-        <p>Carinho e cuidado em cada detalhe!</p>
+        <div class="logo">The Pet House</div>
 
-        <nav>
-            <ul>
-                <li><a href="index.html">Início</a></li>
-                <li><a href="produtos.html">Produtos</a></li>
-                <li><a href="servicos.html">Serviços</a></li>
-                <li><a href="ajuda.html">Ajuda</a></li>
-            </ul>
+        <nav aria-label="Menu principal">
+            <a href="index.html">Início</a>
+            <a href="produtos.html">Produtos</a>
+            <a href="servicos.html">Serviços</a>
+            <a href="agendamento.html">Agendamento</a>
+            <a href="ajuda.html">Ajuda</a>
         </nav>
     </header>
 
-    <main>
-        <h2>Nossos Produtos</h2>
-        <p>Confira nossos produtos para cuidar ainda melhor do seu pet.</p>
+    <main class="container">
 
-        <section>
-            <h2>Acessórios</h2>
-
-            <article>
-                <h3>Caminha para Cachorro</h3>
-                <img src="https://images.unsplash.com/photo-1541599540903-216a46ca1dc0?w=400"
-                     alt="Cachorro descansando" width="200">
-                <p>Caminha confortável para proporcionar descanso ao seu pet.</p>
-                <p>Valor: R$ 89,90</p>
-            </article>
-
-            <article>
-                <h3>Brinquedo para Cães</h3>
-                <img src="https://images.unsplash.com/photo-1535294435445-d7249524ef2e?w=400"
-                     alt="Brinquedo de osso para cachorro" width="200">
-                <p>Brinquedo para estimular a diversão e a atividade do seu cachorro.</p>
-                <p>Valor: R$ 29,90</p>
-            </article>
+        <section class="hero">
+            <h1>Nossos produtos</h1>
+            <p>Confira alguns produtos para cuidar do seu melhor amigo.</p>
         </section>
 
-        <section>
-            <h2>Rações Não Perecíveis</h2>
+        <section class="mt-5">
+            <div class="cards">
 
-            <article>
-                <h3>Ração para Cães</h3>
-                <img src="https://images.unsplash.com/photo-1589924691995-400dc9ecc119?w=400"
-                     alt="Ração seca para cães em um recipiente" width="200">
-                <p>Alimento seco para cães, ideal para a alimentação diária.</p>
-                <p>Valor: R$ 119,90</p>
-            </article>
+                <article class="card">
+                    <img
+                        src="https://images.unsplash.com/photo-1589924691995-400dc9ecc119?w=600"
+                        alt="Ração para animais de estimação">
+                    <h3>Ração Premium</h3>
+                    <p>Alimentação de qualidade para seu pet.</p>
+                    <strong>R$ 89,90</strong>
+                </article>
 
-            <article>
-                <h3>Ração para Gatos</h3>
-                <img src="https://images.unsplash.com/photo-1573865526739-10659fec78a5?w=400"
-                     alt="Gato doméstico" width="200">
-                <p>Alimento seco para gatos, desenvolvido para a rotina alimentar felina.</p>
-                <p>Valor: R$ 99,90</p>
-            </article>
+                <article class="card">
+                    <img
+                        src="https://images.unsplash.com/photo-1601758123927-196b6e0c2e4e?w=600"
+                        alt="Brinquedo para cachorro">
+                    <h3>Brinquedo Pet</h3>
+                    <p>Diversão para seu animal de estimação.</p>
+                    <strong>R$ 29,90</strong>
+                </article>
+
+                <article class="card">
+                    <img
+                        src="https://images.unsplash.com/photo-1601758228041-f3b2795255f1?w=600"
+                        alt="Acessório para animais">
+                    <h3>Acessório Pet</h3>
+                    <p>Mais conforto e estilo para seu companheiro.</p>
+                    <strong>R$ 39,90</strong>
+                </article>
+
+            </div>
         </section>
 
-        <section>
-            <h2>Higiene e Limpeza</h2>
-
-            <article>
-                <h3>Tapete Higiênico</h3>
-                <img src="https://images.unsplash.com/photo-1601758228041-f3b2795255f1?w=400"
-                     alt="Cachorro em ambiente doméstico" width="200">
-                <p>Tapete higiênico para auxiliar na limpeza do ambiente.</p>
-                <p>Valor: R$ 49,90</p>
-            </article>
-
-            <article>
-                <h3>Fraldas para Pets</h3>
-                <img src="https://images.unsplash.com/photo-1552053831-71594a27632d?w=400"
-                     alt="Cachorro de estimação" width="200">
-                <p>Fraldas descartáveis para auxiliar nos cuidados e na higiene do pet.</p>
-                <p>Valor: R$ 39,90</p>
-            </article>
+        <section class="hero mt-5">
+            <h2>Precisa de atendimento?</h2>
+            <p>Agende um horário para seu pet conosco.</p>
+            <a href="agendamento.html" class="btn">Agendar atendimento</a>
         </section>
+
     </main>
 
     <footer>
-        <p>The Pet House - Projeto acadêmico.</p>
-        <p>Todos os direitos reservados.</p>
-        <p><a href="ajuda.html">Central de Ajuda</a></p>
-        <p><a href="index.html">Voltar para o início</a></p>
+        <p>© 2026 The Pet House - Todos os direitos reservados.</p>
     </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/script.js"></script>
 
 </body>
 </html>
